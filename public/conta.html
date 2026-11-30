@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   Minha conta | GERMAX
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+  <script defer="" src="appearance.js">
+  </script>
+  <script defer="" src="app.js">
+  </script>
+ </head>
+ <body>
+  <header>
+   <a aria-label="GERMAX Administradora de Seguros — início" class="brand" href="index.html">
+    <img alt="GERMAX Administradora de Seguros" class="logo-light" src="logo-claro.png"/>
+    <img alt="GERMAX Administradora de Seguros" class="logo-dark" src="logo-escuro.png"/>
+   </a>
+   <nav>
+    <a href="index.html#seguros">
+     Seguros
+    </a>
+    <a href="index.html#avaliacoes">
+     Avaliações
+    </a>
+    <a href="index.html#faq">
+     FAQ
+    </a>
+   </nav>
+   <div class="header-actions">
+    <button aria-pressed="false" id="modeToggle" type="button">
+     Modo escuro
+    </button>
+    <a class="button account-link" href="index.html" rel="noopener">
+     Voltar ao site
+    </a>
+   </div>
+  </header>
+  <div aria-hidden="true" id="decorations">
+  </div>
+  <div class="season" hidden="" id="season">
+  </div>
+  <main>
+   <section class="account-intro">
+    <h1>
+     Minha conta
+    </h1>
+    <p>
+     Escolha seu tipo de acesso.
+    </p>
+    <div class="account-tabs">
+     <a class="button" href="#conta">
+      Cliente / Criar conta
+     </a>
+     <a class="button" href="#administracao">
+      Administrador
+     </a>
+    </div>
+   </section>
+   <section id="conta">
+    <h2>
+     Área do cliente
+    </h2>
+    <div id="account">
+     <p>
+      Carregando acesso...
+     </p>
+    </div>
+    <p id="notice" role="status">
+    </p>
+   </section>
+   <section id="administracao">
+    <h2>
+     Área do administrador
+    </h2>
+    <div id="adminAccount">
+     <p>
+      Carregando acesso...
+     </p>
+    </div>
+    <p id="adminNotice" role="status">
+    </p>
+   </section>
+  </main>
+  <footer>
+   GERMAX • Administradora de Seguros
+   <span>
+    Projeto digital — dados institucionais a confirmar
+   </span>
+  </footer>
+  <a class="floating" href="https://wa.me/5566984261760" id="whatsapp" rel="noopener noreferrer" target="_blank">
+   WhatsApp
+  </a>
+ </body>
+</html>

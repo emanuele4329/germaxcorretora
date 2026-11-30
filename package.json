@@ -1,0 +1,19 @@
+{
+  "name": "germax",
+  "version": "5.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check public/app.js && node --check public/appearance.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.13.1",
+    "bcryptjs": "^2.4.3",
+    "express-session": "^1.18.1",
+    "connect-pg-simple": "^10.0.0",
+    "helmet": "^8.0.0",
+    "express-rate-limit": "^7.5.0",
+    "dotenv": "^16.4.7"
+  }
+}

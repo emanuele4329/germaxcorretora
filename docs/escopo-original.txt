@@ -1,0 +1,381 @@
+# **Projeto GERMAX — Plataforma Digital Completa**
+
+## **GERMAX Confresa | Mato Grosso**
+
+A proposta é transformar a GERMAX em uma plataforma profissional, moderna e completa, que não seja apenas um site institucional, mas um verdadeiro sistema de atendimento, relacionamento e gestão da empresa.
+
+O objetivo é desenvolver um projeto de alto nível, com aparência de empresa consolidada, funcionalidades reais e uma experiência que transmita confiança aos clientes e impressione a equipe responsável pela escolha do projeto.
+
+Abaixo está o resumo consolidado de tudo o que você solicitou, incluindo as novas funcionalidades.
+
+# **1. Identidade visual e design**
+
+[Minimalist And Simplified Logo Designs Midjourney Prompt | PromptBase](https://images.openai.com/static-rsc-4/PXDZPyltq-3RFr04SOeB0pQ95N2nLMaYYEFtclZWbCacO-MqPtKbsrnCHLQXkqtRucEu_uMXSvjJMr5y_wkAYITA4RZ_nNOC7zBdUURplH-dgQ8OKv5bKSx1N-Gw0xHZJBllKTquFgW2MIv7egdIgvCznzAoJMLBMpvwzHdWnVk?purpose=inline)
+
+[promptbase.com](https://promptbase.com/prompt/minimalist-and-simplified-logo-designs?utm_source=chatgpt.com)
+
+**Identidade visual da GERMAX**
+
+- Utilizar a logo oficial enviada, com a coruja preta, branca e dourada.
+- Cores predominantes: preto, branco/marfim e dourado.
+- Design sofisticado, moderno e profissional.
+- Animações suaves e transições elegantes.
+- Layout organizado, com excelente experiência de navegação.
+- Totalmente responsivo para computadores, tablets e celulares.
+- Tipografia elegante e boa legibilidade.
+
+O site deve transmitir:
+
+- Credibilidade.
+- Segurança.
+- Profissionalismo.
+- Modernidade.
+- Confiança.
+- Compromisso com os clientes.
+
+# **2. Site institucional**
+
+A parte pública será a porta de entrada da GERMAX.
+
+Deve apresentar:
+
+1. Página inicial com apresentação impactante da empresa.
+2. História da GERMAX.
+3. Quem somos.
+4. Missão, visão e valores.
+5. Serviços e modalidades de seguros.
+6. Diferenciais da empresa.
+7. Por que escolher a GERMAX?
+8. Perguntas frequentes.
+9. Depoimentos e avaliações de clientes.
+10. Página de contato.
+11. Informações de localização em Confresa-MT.
+12. Políticas de privacidade e utilização de cookies.
+
+O site deverá apresentar as oito categorias de seguros previstas no escopo inicial, cada uma com sua própria descrição e opção de solicitar atendimento ou cotação.
+
+# **3. Sistema de contato pelo WhatsApp**
+
+[How to Group Video Chat With Up to Eight People in WhatsApp - MacRumors](https://images.openai.com/static-rsc-4/zLrD63y0IRefcdXhOe7Ybl4LBKywIkvzO3VK94u5plLdSMrNp9zi7-xH75a-zUe3T_cOR-xO41HWsxYxLwlJ0b7jU0BBEzutteBDWh7BOKuaY-46jhbdCAhOKLFmBtUAH-Pjy3DT6cLRFuY1xXj7H_iq0so3b2rq2nlrcxWItjI?purpose=inline)
+
+**Contato direto pelo WhatsApp**
+
+Funcionalidade essencial
+
+O cliente poderá iniciar uma conversa diretamente com a GERMAX.
+
+Funcionalidades:
+
+- Botão flutuante de WhatsApp em todas as páginas.
+- Botões de contato nas páginas dos serviços.
+- Abrir diretamente o aplicativo WhatsApp no celular, ou WhatsApp Web no computador.
+- Mensagem automática personalizada.
+- Formulário de interesse que pode direcionar o cliente para uma conversa.
+- Atalho para solicitar cotação.
+- Atalho para solicitar assistência.
+
+O número oficial da empresa deverá ser configurado no sistema.
+
+# **4. Área de avaliações dos clientes**
+
+Nova funcionalidade solicitada
+
+Criar um espaço exclusivo onde os clientes possam avaliar o trabalho da GERMAX.
+
+[Optima Dynamics Consulting | Wix Marketplace | Wix.com](https://images.openai.com/static-rsc-4/JNa44pSR0ktmcTYDIQt28NB9Xfyv1zFpHu1jnwryAHjWz96YbytwxcGVO_gNQYdwIdb4kB_cQYuER928EI6KfgtzmnyuNSEoSUPyq3tpZ8Fd_bf6RKg2IA8T5GkfJGO03VRxW7ayCYYpTMQgz8NsaqclCHZBgadlNE_NZ_MTvis?purpose=inline)
+
+[wix.com](https://www.wix.com/marketplace/template/1d7da4f8-0034-4b9c-ba35-b2a2099718ea?utm_source=chatgpt.com)
+
+**O que deverá ter:**
+
+- Formulário para enviar avaliações.
+- Nome do cliente.
+- Nota de 1 a 5 estrelas.
+- Comentário sobre o atendimento.
+- Data da avaliação.
+- Opção de enviar avaliação pelo celular.
+- Exibição das avaliações aprovadas no site.
+- Média geral das notas.
+- Quantidade total de avaliações.
+
+**Controle administrativo:**
+
+- Receber novas avaliações.
+- Aprovar ou rejeitar comentários.
+- Ocultar avaliações inadequadas.
+- Excluir avaliações.
+- Visualizar a média de satisfação.
+- Gerenciar os depoimentos exibidos na página inicial.
+
+As avaliações deverão passar por aprovação antes de aparecerem publicamente.
+
+# **5. Central de assistência ao cliente**
+
+Nova funcionalidade solicitada
+
+Essa será uma das partes mais importantes da plataforma.
+
+A GERMAX terá uma área específica para que seus clientes possam solicitar ajuda sem precisar depender exclusivamente do WhatsApp.
+
+[helpdesk by Sasha Cher | Dribbble](https://images.openai.com/static-rsc-4/o6vYWBQC5JLeG0cBoGdvY1z81-NqPRhnCaIoD6g2uoKaDsSUmNg8Gl03Eyw7l_UHKUC_vHe7VN6zpHq_7T89NNesbvDzgJoXTFla04U_hzLcJuHF-NsPmR08LGGlDM5Oxminhxv2SDqTVoaRw-Ihk2_6OMcbd3FhJdbHfHzUXkY?purpose=inline)
+
+[dribbble.com](https://dribbble.com/sashach/collections/6334530-helpdesk?utm_source=chatgpt.com)
+
+**Área do cliente:**
+
+- Abrir uma solicitação de assistência.
+- Informar nome e contato.
+- Selecionar o tipo de atendimento.
+- Descrever o problema ou necessidade.
+- Anexar documentos ou imagens.
+- Receber um número de protocolo.
+- Consultar o andamento da solicitação.
+- Acompanhar respostas da equipe.
+- Consultar o histórico de atendimentos.
+- Solicitar retorno pelo WhatsApp.
+
+**Categorias de assistência:**
+
+- Dúvidas sobre seguros.
+- Solicitação de informações.
+- Problemas com atendimento.
+- Atualização de dados.
+- Solicitação de documentos.
+- Suporte relacionado ao seguro contratado.
+- Renovação de seguros.
+- Outros assuntos.
+
+**Status dos atendimentos:**
+
+| Status             | Significado              |
+| ------------------ | ------------------------ |
+| Recebido           | Solicitação registrada   |
+| Em análise         | Equipe verificando       |
+| Em atendimento     | Equipe trabalhando       |
+| Aguardando cliente | Necessita de informações |
+| Concluído          | Atendimento finalizado   |
+
+O cliente deverá conseguir acompanhar tudo através de um protocolo ou de sua área de acesso.
+
+# **6. Sistema de cotação e solicitações**
+
+Criar um sistema que facilite a captação de novos clientes.
+
+Funcionalidades:
+
+- Formulário de cotação por etapas.
+- Identificação do cliente.
+- Seleção do seguro desejado.
+- Coleta das informações necessárias.
+- Campo para observações.
+- Envio da solicitação.
+- Geração de registro no sistema.
+- Encaminhamento para atendimento.
+- Possibilidade de continuar a conversa pelo WhatsApp.
+
+Cada solicitação deverá ficar registrada no painel administrativo.
+
+# **7. Painel administrativo completo**
+
+Área restrita da GERMAX
+
+O painel administrativo será o centro de controle de toda a plataforma.
+
+[Custom ERP Software Development Company | Yellow](https://images.openai.com/static-rsc-4/5H_B4GheTgqs0v2GneHEXN5rL20UsR9U-ypA096FH6aeGwd9gXDwJWduZ6XTmeDSnnqqka91bAYuPU7jPrAjVeS3KopRrORldz0htb5knekTfYqVyi-6_blxqVITmXjxpOR6mMiKxS3SEl-AV3plboZGG6mAsGYwW1bdz_39jIw?purpose=inline)
+
+[yellow.systems](https://yellow.systems/enterprise-resource-planning-software-services?utm_source=chatgpt.com)
+
+**Dashboard principal**
+
+- Quantidade de clientes cadastrados.
+- Novas solicitações.
+- Cotações recebidas.
+- Atendimentos pendentes.
+- Atendimentos concluídos.
+- Avaliações recebidas.
+- Média de satisfação.
+- Gráficos de desempenho.
+- Indicadores de movimentação.
+
+**Gerenciamento de clientes**
+
+- Cadastrar clientes.
+- Editar informações.
+- Consultar cadastros.
+- Pesquisar clientes.
+- Consultar histórico.
+- Visualizar solicitações relacionadas.
+
+**Gerenciamento de cotações**
+
+- Receber solicitações.
+- Visualizar informações.
+- Alterar status.
+- Registrar observações.
+- Organizar solicitações por categoria.
+- Consultar histórico.
+
+**Gerenciamento de assistência**
+
+- Visualizar chamados.
+- Responder clientes.
+- Alterar status.
+- Atribuir responsáveis.
+- Consultar protocolos.
+- Registrar histórico de atendimento.
+
+**Gerenciamento de avaliações**
+
+- Aprovar comentários.
+- Rejeitar avaliações.
+- Excluir conteúdos.
+- Consultar notas.
+- Acompanhar satisfação.
+
+**Gerenciamento do site**
+
+- Editar informações institucionais.
+- Atualizar serviços.
+- Alterar contatos.
+- Gerenciar perguntas frequentes.
+- Atualizar depoimentos.
+- Administrar conteúdo das páginas.
+
+# **8. Área do cliente**
+
+Além do site público e do painel administrativo, a GERMAX deverá possuir uma área reservada para os clientes.
+
+Nela, o cliente poderá:
+
+- Fazer cadastro e login.
+- Consultar seus dados.
+- Acompanhar solicitações.
+- Consultar protocolos.
+- Acompanhar atendimentos.
+- Visualizar respostas da equipe.
+- Consultar seu histórico.
+- Atualizar informações cadastrais.
+
+O acesso deverá ser protegido por autenticação.
+
+# **9. Tecnologia e funcionamento**
+
+Um dos seus requisitos mais importantes é receber o projeto completo, com todos os códigos e arquivos organizados, sem depender de um site pronto ou de uma plataforma que limite as funcionalidades.
+
+**O projeto deverá:**
+
+- Ser desenvolvido com código próprio.
+- Utilizar Node.js no backend.
+- Utilizar PostgreSQL para banco de dados.
+- Ter frontend e backend integrados.
+- Possuir APIs funcionais.
+- Ter autenticação administrativa.
+- Possuir validação de formulários.
+- Ter proteção de rotas e dados.
+- Ser responsivo.
+- Ter estrutura preparada para expansão.
+
+**Funcionamento local e hospedagem no Render**
+
+O projeto deverá funcionar nos dois ambientes:
+
+**1. Execução local**
+
+- Instalação das dependências.
+- Configuração do arquivo `.env`.
+- Conexão com banco de dados.
+- Inicialização pelo terminal.
+- Acesso pelo navegador em `localhost:3000`.
+
+  **2. Hospedagem no Render**
+- Configuração de implantação.
+- Arquivo `render.yaml`.
+- Banco PostgreSQL.
+- Variáveis de ambiente.
+- Inicialização automática.
+- Site disponível pela internet.
+
+**Arquivos que deverão ser entregues:**
+
+- Código-fonte completo.
+- Frontend completo.
+- Backend completo.
+- Banco de dados e estrutura de tabelas.
+- Arquivo `.env.example`.
+- Arquivo `render.yaml`.
+- Configurações de instalação.
+- README com instruções detalhadas.
+- Sistema administrativo funcional.
+- Todas as páginas e funcionalidades integradas.
+
+# **10. Segurança e profissionalismo**
+
+A plataforma também deverá contar com:
+
+- Proteção de senhas.
+- Autenticação segura.
+- Controle de acesso administrativo.
+- Validação de dados.
+- Proteção contra envios indevidos.
+- Tratamento de erros.
+- Backup e estratégia de recuperação do banco.
+- Proteção de informações dos clientes.
+- Adequação à LGPD.
+- Termos de uso e política de privacidade.
+
+# **11. Mapa geral da plataforma**
+
+A estrutura final será:
+
+# **GERMAX**
+
+PLATAFORMA DIGITAL
+
+**Site institucional**
+
+Apresentação, serviços, seguros, contato e FAQ.
+
+**Área do cliente**
+
+Cadastro, login e histórico.
+
+**Central de assistência**
+
+Chamados, protocolos e suporte.
+
+**Avaliações**
+
+Notas, comentários e satisfação.
+
+**Sistema de cotações**
+
+Solicitações e acompanhamento.
+
+**WhatsApp**
+
+Contato e atendimento direto.
+
+**PAINEL ADMINISTRATIVO**
+
+Controle central de clientes, cotações, assistência, avaliações, serviços, conteúdos e indicadores.
+
+# **12. Resultado esperado**
+
+A GERMAX deverá receber uma plataforma que:
+
+- Impressione visualmente desde a primeira página.
+- Facilite a contratação e a solicitação de seguros.
+- Aproximе a empresa dos clientes.
+- Organize todos os atendimentos.
+- Permita acompanhar solicitações.
+- Aumente a confiança através das avaliações.
+- Facilite o trabalho dos funcionários.
+- Centralize as informações em um único painel.
+- Funcione de verdade, não apenas como uma demonstração visual.
+- Esteja preparada para crescer junto com a empresa.
+
+**Minha recomendação para o projeto:** não entregar apenas um site bonito. Entregar um sistema empresarial completo, com funcionalidades integradas, banco de dados, área do cliente, central de assistência e painel administrativo realmente operacional.
+
+Esse é o nível de projeto que deve ser apresentado à GERMAX para se destacar dos concorrentes.
+
+*Observação: WhatsApp, envio de notificações, banco de dados e demais integrações precisarão das respectivas configurações e credenciais oficiais da empresa para funcionar em produção.*
